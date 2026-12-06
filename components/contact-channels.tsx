@@ -1,34 +1,12 @@
 "use client";
 
-import { useState } from "react";
-import { Check, Copy, MessageCircle } from "lucide-react";
+import { MessageCircle } from "lucide-react";
 import type { Language } from "@/lib/profile-data";
 
 export function ContactChannels({ language, basePath }: { language: Language; basePath: string }) {
-  const [status, setStatus] = useState("");
   const en = language === "en";
-  const group = "1132238333";
-  const copyGroup = async () => {
-    try {
-      await navigator.clipboard.writeText(group);
-      setStatus(en ? "QQ group number copied" : "QQ 群号已复制");
-    } catch {
-      setStatus(en ? `Please copy: ${group}` : `请手动复制：${group}`);
-    }
-  };
   return (
     <div className="mt-3 space-y-3">
-      <div className="flex flex-wrap items-center justify-between gap-4 border border-white/[0.35] bg-white/[0.05] px-5 py-4">
-        <div>
-          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-white/[0.55]">{en ? "QQ GROUP" : "QQ 交流群"}</p>
-          <p className="mt-2 break-all text-xl font-semibold tracking-wide">{group}</p>
-        </div>
-        <button type="button" onClick={copyGroup} className="inline-flex min-h-11 items-center gap-2 border border-white/[0.45] px-4 py-2 text-sm hover:bg-[#ff4f18] hover:text-black">
-          {status && !status.includes(group) ? <Check className="h-4 w-4" aria-hidden="true" /> : <Copy className="h-4 w-4" aria-hidden="true" />}
-          {en ? "Copy number" : "复制群号"}
-        </button>
-      </div>
-      <p role="status" aria-live="polite" className="text-sm text-white/80">{status}</p>
       <details className="border border-white/[0.35] bg-white/[0.05] px-5 py-4">
         <summary className="flex min-h-8 cursor-pointer items-center gap-3 text-sm font-semibold">
           <MessageCircle className="h-4 w-4 text-[#ff4f18]" aria-hidden="true" />
