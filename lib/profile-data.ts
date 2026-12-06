@@ -141,10 +141,12 @@ export const education = {
 export const projects = [
 {
   "title": "Leaflume · 收藏与记录",
-  "english": "AI-assisted Product Delivery",
+  "english": "Live App · Generating Revenue",
   "icon": BookOpenText,
-  "body": "把散落在不同平台的链接、图片与文字集中整理，结合分类、标签、阅读批注与 Moment 日记，让收藏与个人记录连接起来。提供 iPhone、iPad 与 Mac 预览版。",
+  "body": "我自己发起、上线并持续运营的 App，已经产生实际收入。把散落在不同平台的链接、图片与文字集中整理，结合分类、标签、阅读批注与 Moment 日记，提供 iPhone、iPad 与 Mac 预览版。",
   "tags": [
+    "已上线 · 有收入",
+    "自有产品",
     "产品策划",
     "界面体验",
     "AI 协作开发",
@@ -162,7 +164,7 @@ export const projects = [
   ],
   "caseStudy": {
     "challenge": "收藏分散在多个平台，保存之后难找回，灵感与自己的想法也容易脱节。",
-    "contribution": "围绕日常收藏与记录需求，确定功能优先级、界面与交互取舍，借助 AI 协作完成实现，并跟进用户反馈、版本发布与官网交付。",
+    "contribution": "作为产品发起人与运营者，围绕收藏与记录需求确定功能优先级、界面与交互取舍，借助 AI 协作开发，完成上架、付费会员方案、用户反馈与版本迭代，让产品形成实际收入。",
     "workflow": [
       "把真实使用中的收藏、查找与记录问题转成具体需求。",
       "设计分类、标签、阅读批注与 Moment 的使用路径。",
@@ -170,6 +172,7 @@ export const projects = [
       "根据用户反馈持续调整，并扩展 Mac 使用与官网下载入口。"
     ],
     "deliverables": [
+      "已在 App Store 上线并产生实际收入的自有 App",
       "Leaflume iPhone / iPad 应用",
       "Mac 预览版与官网下载入口",
       "收藏整理、阅读批注与 Moment 日记体验",
@@ -600,10 +603,12 @@ export const localizedProfile = {
     projects: [
 {
   "title": "Leaflume · Collections & Moments",
-  "english": "AI-assisted Product Delivery",
+  "english": "Live App · Generating Revenue",
   "icon": BookOpenText,
-  "body": "Brings links, images and text from different platforms into one place, combining folders, tags, reading annotations and a Moment journal. Available on iPhone and iPad, with a Mac preview.",
+  "body": "A self-initiated app that I have publicly launched and continue to operate, generating actual revenue. Brings links, images and text together with folders, tags, reading annotations and a Moment journal. Available on iPhone and iPad, with a Mac preview.",
   "tags": [
+    "Live · Generating Revenue",
+    "Own Product",
     "Product Planning",
     "Interface Experience",
     "AI-assisted Development",
@@ -621,7 +626,7 @@ export const localizedProfile = {
   ],
   "caseStudy": {
     "challenge": "Saved material is scattered across platforms, difficult to find again and disconnected from personal notes.",
-    "contribution": "Frames daily collection and journaling needs, sets priorities and interaction decisions, coordinates AI-assisted implementation, and follows feedback, releases and website delivery.",
+    "contribution": "As the product creator and operator, defines collection and journaling needs, sets priorities and interface decisions, coordinates AI-assisted development, and handles release, paid membership, feedback and iteration to generate revenue.",
     "workflow": [
       "Turn collection, retrieval and journaling problems into concrete requirements.",
       "Shape the paths for organization, reading annotations and Moment entries.",
@@ -629,6 +634,7 @@ export const localizedProfile = {
       "Iterate from feedback and extend access to a Mac preview and official downloads."
     ],
     "deliverables": [
+      "Own app released on the App Store and generating actual revenue",
       "Leaflume for iPhone and iPad",
       "Mac preview and official download entry",
       "Collection, annotation and Moment journaling experiences",
