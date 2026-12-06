@@ -139,6 +139,78 @@ export const education = {
 };
 
 export const projects = [
+{
+  "title": "Leaflume · 收藏与记录",
+  "english": "AI-assisted Product Delivery",
+  "icon": BookOpenText,
+  "body": "把散落在不同平台的链接、图片与文字集中整理，结合分类、标签、阅读批注与 Moment 日记，让收藏与个人记录连接起来。提供 iPhone、iPad 与 Mac 预览版。",
+  "tags": [
+    "产品策划",
+    "界面体验",
+    "AI 协作开发",
+    "发布与迭代"
+  ],
+  "links": [
+    {
+      "label": "产品官网与 Mac 下载",
+      "href": "https://leaflume.top/"
+    },
+    {
+      "label": "App Store",
+      "href": "https://apps.apple.com/cn/app/id6823768405"
+    }
+  ],
+  "caseStudy": {
+    "challenge": "收藏分散在多个平台，保存之后难找回，灵感与自己的想法也容易脱节。",
+    "contribution": "围绕日常收藏与记录需求，确定功能优先级、界面与交互取舍，借助 AI 协作完成实现，并跟进用户反馈、版本发布与官网交付。",
+    "workflow": [
+      "把真实使用中的收藏、查找与记录问题转成具体需求。",
+      "设计分类、标签、阅读批注与 Moment 的使用路径。",
+      "借助 AI 协作开发，复核界面、功能与版本交付。",
+      "根据用户反馈持续调整，并扩展 Mac 使用与官网下载入口。"
+    ],
+    "deliverables": [
+      "Leaflume iPhone / iPad 应用",
+      "Mac 预览版与官网下载入口",
+      "收藏整理、阅读批注与 Moment 日记体验",
+      "产品官网、使用说明与迭代反馈"
+    ]
+  }
+},
+{
+  "title": "心诚则灵·观音",
+  "english": "Calendar & Personal Journal",
+  "icon": BookOpenText,
+  "body": "围绕日历、每日慧语与个人日记的安静记录应用，结合翻页体验、经文阅读与掌中佛堂，让日常回看和个人记录拥有舒缓的节奏。",
+  "tags": [
+    "产品构思",
+    "日历与记录",
+    "阅读体验",
+    "AI 协作交付"
+  ],
+  "links": [
+    {
+      "label": "App Store",
+      "href": "https://apps.apple.com/us/app/id6813747299"
+    }
+  ],
+  "caseStudy": {
+    "challenge": "希望把日期、每日阅读与个人记录放在一个安静的空间，减少复杂操作对日常使用的打扰。",
+    "contribution": "梳理日历、慧语、日记与经文的内容层级，确定翻页与明暗外观体验，借助 AI 协作迭代应用并完成上架交付。",
+    "workflow": [
+      "明确日历、阅读与记录的日常使用场景。",
+      "设计日期翻页、内容呈现与私人日记的路径。",
+      "借助 AI 协作实现并调整视觉、交互与阅读细节。",
+      "围绕发布版本核对功能说明，持续跟进使用反馈。"
+    ],
+    "deliverables": [
+      "已上架的 iOS 应用",
+      "日历翻页与每日慧语",
+      "个人日记、经文阅读与掌中佛堂",
+      "明暗外观与可选 iCloud 同步"
+    ]
+  }
+},
   {
     title: "NAAI / EAE 会员信息治理与内容质量闭环",
     english: "Member Information Governance",
@@ -526,6 +598,78 @@ export const localizedProfile = {
       body: "Training in English language, pedagogy, curriculum design and teaching practice, with a foundation in education content and written English materials.",
     },
     projects: [
+{
+  "title": "Leaflume · Collections & Moments",
+  "english": "AI-assisted Product Delivery",
+  "icon": BookOpenText,
+  "body": "Brings links, images and text from different platforms into one place, combining folders, tags, reading annotations and a Moment journal. Available on iPhone and iPad, with a Mac preview.",
+  "tags": [
+    "Product Planning",
+    "Interface Experience",
+    "AI-assisted Development",
+    "Release & Iteration"
+  ],
+  "links": [
+    {
+      "label": "Website & Mac Download",
+      "href": "https://leaflume.top/"
+    },
+    {
+      "label": "App Store",
+      "href": "https://apps.apple.com/cn/app/id6823768405"
+    }
+  ],
+  "caseStudy": {
+    "challenge": "Saved material is scattered across platforms, difficult to find again and disconnected from personal notes.",
+    "contribution": "Frames daily collection and journaling needs, sets priorities and interaction decisions, coordinates AI-assisted implementation, and follows feedback, releases and website delivery.",
+    "workflow": [
+      "Turn collection, retrieval and journaling problems into concrete requirements.",
+      "Shape the paths for organization, reading annotations and Moment entries.",
+      "Coordinate AI-assisted development and review interfaces, functions and release delivery.",
+      "Iterate from feedback and extend access to a Mac preview and official downloads."
+    ],
+    "deliverables": [
+      "Leaflume for iPhone and iPad",
+      "Mac preview and official download entry",
+      "Collection, annotation and Moment journaling experiences",
+      "Product website, guidance and feedback-driven iterations"
+    ]
+  }
+},
+{
+  "title": "Xincheng · Guanyin",
+  "english": "Calendar & Personal Journal",
+  "icon": BookOpenText,
+  "body": "A quiet calendar and personal journal with daily reflections, page-turning interactions, scripture reading and a virtual devotional space, designed for an unhurried daily routine.",
+  "tags": [
+    "Product Concept",
+    "Calendar & Journaling",
+    "Reading Experience",
+    "AI-assisted Delivery"
+  ],
+  "links": [
+    {
+      "label": "App Store",
+      "href": "https://apps.apple.com/us/app/id6813747299"
+    }
+  ],
+  "caseStudy": {
+    "challenge": "Bring dates, daily reading and private journaling into a calm space without adding unnecessary interaction.",
+    "contribution": "Organizes the calendar, daily reflections, journal and reading hierarchy, directs page-turning and light/dark presentation, and coordinates AI-assisted iteration and App Store delivery.",
+    "workflow": [
+      "Define daily calendar, reading and journaling scenarios.",
+      "Shape date navigation, content presentation and private journal flows.",
+      "Use AI-assisted implementation to refine visual, interaction and reading details.",
+      "Check release descriptions against shipped features and follow user feedback."
+    ],
+    "deliverables": [
+      "Published iOS application",
+      "Calendar page turning and daily reflections",
+      "Personal journal, scripture reading and virtual devotional space",
+      "Light/dark presentation and optional iCloud sync"
+    ]
+  }
+},
       {
         title: "NAAI & EAE Member Information Governance",
         english: "Content Quality Loop",
@@ -657,3 +801,4 @@ export const localizedProfile = {
 };
 
 export type Language = keyof typeof localizedProfile;
+

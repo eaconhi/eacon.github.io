@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
-const siteUrl = "https://eaconhi.github.io/eacon.github.io";
+const siteUrl = "https://xpeng.win/profile";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -39,3 +39,4 @@ export default function RootLayout({
     </html>
   );
 }
+

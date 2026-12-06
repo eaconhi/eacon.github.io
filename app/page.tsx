@@ -11,6 +11,7 @@ import {
   MessageCircle,
   Workflow
 } from "lucide-react";
+import { ContactChannels } from "@/components/contact-channels";
 import { CopyEmail } from "@/components/copy-email";
 import { Hero } from "@/components/hero";
 import { ProtectedEducation, ProtectedResumeDownload } from "@/components/private-access";
@@ -395,6 +396,7 @@ export default function Home() {
                   <p className="text-xs font-semibold uppercase tracking-[0.16em] text-white/[0.42]">{sections.contact.wechatIdLabel}</p>
                   <p className="mt-2 text-lg font-semibold text-white">{person.wechat}</p>
                 </div>
+                <ContactChannels language={language} basePath={basePath} />
                 <ProtectedResumeDownload
                   href={`${basePath}/${language === "en" ? "eacon-jing-resume-en.pdf" : "eacon-jing-resume.pdf"}`}
                   copy={profile.privateAccess}
@@ -427,3 +429,4 @@ export default function Home() {
     </main>
   );
 }
+
